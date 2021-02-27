@@ -13,6 +13,9 @@ https://quizee-ab.tistory.com/14
 ### yolo 파일 weights -> tflite convert
 https://github.com/hunglc007/tensorflow-yolov4-tflite
 
+* 양자화의 이점?
+https://www.tensorflow.org/lite/performance/post_training_quantization
+
 ### 내가 만든 모델 사용하기
 개인블로그: https://wiserloner.tistory.com/1379
 <br>
