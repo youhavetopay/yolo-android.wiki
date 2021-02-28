@@ -20,3 +20,9 @@ https://www.tensorflow.org/lite/performance/post_training_quantization
 개인블로그: https://wiserloner.tistory.com/1379
 <br>
 (텐서플로우 공홈) : https://www.tensorflow.org/lite/inference_with_metadata/lite_support  
+<br>
+
+## 안드로이드 디자인 패턴
+1. mvp패턴
+* https://black-jin0427.tistory.com/149?category=727620 <br>
+* https://medium.com/@papered/android-how-to-mvp-1ff398b25cb1 (패턴 구조에 대한 설명이 같이 있음)
