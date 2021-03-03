@@ -5,7 +5,7 @@ Welcome to the yolo-android wiki!
 기본파일 주소 : https://github.com/tensorflow/examples/tree/master/lite/examples/object_detection/android
 
 ## 비슷한 프로젝트
-https://tech.kakaoenterprise.com/84
+https://tech.kakaoenterprise.com/84 <br>
 Inception v4 를 이용하여 음식을 판별하여 음식 정보 등을 나타내고 이에 따른 운동을 추천
 
 ### yolo 깃허브
