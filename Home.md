@@ -4,6 +4,9 @@ Welcome to the yolo-android wiki!
 ## Tensorflow Lite Object Detection Android Example
 기본파일 주소 : https://github.com/tensorflow/examples/tree/master/lite/examples/object_detection/android
 
+## 비슷한 프로젝트
+https://tech.kakaoenterprise.com/84
+
 ### yolo 깃허브
 https://github.com/AlexeyAB/darknet
 
