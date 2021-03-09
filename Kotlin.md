@@ -4,3 +4,8 @@ https://kotlinlang.org/docs/basic-syntax.html#for-loop
 
 ### Kotlin MVP Model
 예제: https://thdev.tech/androiddev/2016/10/12/Android-MVP-Intro/
+
+
+### android CameraX Preview example
+* CameraX : 카메라 앱 개발을 더 쉽게 할 수 있도록 만들어진 Jetpack 지원 라이브러리   (Android 5.0(API 수준 21)까지 호환됩니다.)
+https://developer.android.com/training/camerax/preview?hl=ko
