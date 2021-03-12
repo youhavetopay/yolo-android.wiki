@@ -8,5 +8,6 @@
 * yoloMark 사용법 및 cfg파일 설명 
     * https://ctkim.tistory.com/82
     * https://reyrei.tistory.com/20
+    * cfg파일 설명:  https://eehoeskrap.tistory.com/370?category=705416
 
 * 명령어 정리 : https://murra.tistory.com/18?category=693207
