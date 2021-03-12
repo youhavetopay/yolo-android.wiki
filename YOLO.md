@@ -11,3 +11,9 @@
     * cfg파일 설명:  https://eehoeskrap.tistory.com/370?category=705416
 
 * 명령어 정리 : https://murra.tistory.com/18?category=693207
+
+
+
+### YOLO Pytorch로 구현하는 과정???
+* yolo에 대한 설명 및 변환과정?  https://wingnim.tistory.com/56?category=771808
+    * 위에 블로그에서 참조한 외국 블로그 : https://blog.paperspace.com/tag/series-yolo/
