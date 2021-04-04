@@ -12,7 +12,8 @@
 
 * 명령어 정리 : https://murra.tistory.com/18?category=693207
 
-
+* colab에서 학습하는 방법 https://hanryang1125.tistory.com/17
+   1. cuda 랑 cudnn은 할 필요없고 make파일 수정은 파일 직접 열어서 하기
 
 ### YOLO Pytorch로 구현하는 과정???
 * yolo에 대한 설명 및 변환과정?  https://wingnim.tistory.com/56?category=771808
