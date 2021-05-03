@@ -18,3 +18,8 @@
 ### YOLO Pytorch로 구현하는 과정???
 * yolo에 대한 설명 및 변환과정?  https://wingnim.tistory.com/56?category=771808
     * 위에 블로그에서 참조한 외국 블로그 : https://blog.paperspace.com/tag/series-yolo/
+
+### YOLO 데이터셋 관련
+* 일본음식에 대한 데이터셋으로 학습하는 과정 : https://eungbean.github.io/2018/11/07/yolo-for-realtime-food-recognition/
+* IEEE에서 제공하는 이미지 셋 <br>
+  https://ieee-dataport.org/open-access/foodd-food-detection-dataset-calorie-measurement-using-food-images#files
