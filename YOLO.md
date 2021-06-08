@@ -28,3 +28,6 @@
 * 학습 잘 시키는 방법 : https://ichi.pro/ko/yolov4-deo-na-eun-model-eul-guchughagiwihan-10-gaji-jeonsul-83865789408934
 * 전처리 종류:  https://blog.roboflow.com/yolov4-data-augmentation/
 * 그레이스케일 이유 : https://stackoverflow.com/questions/12752168/why-we-should-use-gray-scale-for-image-processing
+* 히스토그램 방법의 장단점
+<br>
+https://velog.io/@oosiz/HE-AHE-CLAHE-%EB%B9%84%EA%B5%90%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B8%B0%EB%B2%95-Contrast-%EC%A1%B0%EC%A0%95
