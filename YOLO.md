@@ -24,6 +24,6 @@
 * IEEE에서 제공하는 이미지 셋 <br>
   https://ieee-dataport.org/open-access/foodd-food-detection-dataset-calorie-measurement-using-food-images#files
 
-### 이미지 전처리 관련 roboflow라는 사이트에서 뭘 많이 해줌
+### 이미지 전처리 관련 ( roboflow라는 사이트에서 뭘 많이 해줌 ) 
 * 학습 잘 시키는 방법 : https://ichi.pro/ko/yolov4-deo-na-eun-model-eul-guchughagiwihan-10-gaji-jeonsul-83865789408934
 * 전처리 종류:  https://blog.roboflow.com/yolov4-data-augmentation/
