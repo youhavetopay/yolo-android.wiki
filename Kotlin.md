@@ -2,6 +2,8 @@
 
 https://kotlinlang.org/docs/basic-syntax.html#for-loop
 
+*Kotlin 설명 블로그 https://velog.io/@haero_kim/%EC%9A%B0%EB%A6%AC-%EA%B0%99%EC%9D%B4-...-%EC%BD%94%ED%8B%80%EB%A6%B0-%ED%95%A0%EA%B9%8C%EC%9A%94
+
 ### Kotlin MVP Model
 예제: https://thdev.tech/androiddev/2016/10/12/Android-MVP-Intro/
 
